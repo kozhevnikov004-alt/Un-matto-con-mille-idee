@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вадим Кожевников — портфолио инженера-конструктора</title>
+<meta name="description" content="Два проекта Вадима Кожевникова с видеодемонстрациями. Интерактивная 3D-модель INSIDE и приложение для сверки документов AI Detective.">
+<meta name="author" content="Вадим Кожевников">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Вадим Кожевников — инженер-конструктор">
+<meta property="og:description" content="INSIDE и AI Detective. Две видеодемонстрации проектов, созданных с помощью ИИ.">
+<meta property="og:image" content="media/preview.png">
+<meta property="og:image:alt" content="Вадим Кожевников. Проекты INSIDE и AI Detective">
+<link rel="icon" type="image/svg+xml" href="media/vk.svg">
+<link rel="preload" href="media/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+<button id="splash" type="button" aria-label="Пропустить заставку" hidden>
+  <span class="signature" lang="en">
+    <span class="emblem"><img src="media/vk.svg" alt="" width="216" height="148"></span>
+    <span class="credit">Designed by</span>
+    <span class="author">Vadim Kozhevnikov</span>
+  </span>
+  <span class="skip">Пропустить <span>→</span></span>
+</button>
+<div id="site">
+<nav aria-label="Основное меню">
+  <button class="brand" aria-label="Повторить заставку" title="Повторить заставку"><img width="46" height="32" src="media/vk.svg" alt="VK"></button>
+  <div class="links"><a href="#work">Проекты</a><a href="#about">Обо мне</a></div>
+  <div class="city"><i></i>Казань <time></time></div>
+</nav>
+<main>
+<header class="intro">
+  <h1>Вадим Кожевников</h1>
+  <p>Инженер-конструктор. Создаю приложения <strong>с помощью ИИ.</strong></p>
+</header>
+<section class="grid" id="work" aria-label="Видеопрезентации проектов">
+<article class="tile night">
+  <div class="copy">
+    <div class="meta">Интерактивная 3D-модель</div>
+    <div class="row"><h2>INSIDE</h2><button class="play" data-film="inside" aria-label="Смотреть видео об INSIDE, 24 секунды"><i></i>00:24</button></div>
+    <p>Как устроен электродвигатель</p>
+  </div>
+  <div class="picture"><img src="media/motor.webp" alt="Электродвигатель в разрезе с медными обмотками"></div>
+</article>
+<article class="tile day">
+  <div class="copy">
+    <div class="meta">Приложение для Windows</div>
+    <div class="row"><h2>AI Detective</h2><button class="play" data-film="detective" aria-label="Смотреть видео об AI Detective, 20 секунд"><i></i>00:20</button></div>
+    <p>Сверка договоров и предложений</p>
+  </div>
+  <div class="picture"><img src="media/screen.webp" alt="Сравнение сумм и сроков в двух документах"></div>
+</article>
+<article class="tile soon graphite" aria-label="Проект 03 — скоро"></article>
+<article class="tile soon silver" aria-label="Проект 04 — скоро"></article>
+</section>
+<section id="about">
+  <h2>Обо мне</h2>
+  <div><p>В инженерной работе я привык разбираться, как устроена техника. Так появился INSIDE. В нём можно разобрать двигатель и увидеть, как его детали работают вместе.</p>
+  <p>В AI Detective я решал другую задачу. Приложение показывает, где в договоре изменились цена или срок поставки по сравнению с предложением.</p>
+  <p class="tech">Оба проекта я создал с помощью Codex. Для 3D-модели использовал Three.js, для приложения — Python и Qt Quick. Документы сверяются локально по заданным правилам.</p></div>
+</section>
+</main>
+<footer><span>© 2026 Вадим Кожевников</span><a href="#top">Наверх ↑</a></footer>
+</div>
+<dialog aria-labelledby="name">
+  <div class="row"><strong id="name"></strong><button aria-label="Закрыть видео" autofocus>×</button></div>
+  <video controls playsinline preload="metadata" controlsList="nodownload"></video>
+</dialog>
+<script src="portfolio.js"></script>
+</body>
+</html>
+
