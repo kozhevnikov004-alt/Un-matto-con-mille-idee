@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Вадим Кожевников — портфолио инженера-конструктора</title>
-<meta name="description" content="Два проекта Вадима Кожевникова с видеодемонстрациями. Интерактивная 3D-модель INSIDE и приложение для сверки документов AI Detective.">
+<meta name="description" content="Личные проекты Вадима Кожевникова с видеопрезентациями. Электродвигатель в 3D, сверка документов и CRM для магазина электроники.">
 <meta name="author" content="Вадим Кожевников">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Вадим Кожевников — инженер-конструктор">
-<meta property="og:description" content="INSIDE и AI Detective. Две видеодемонстрации проектов, созданных с помощью ИИ.">
+<meta property="og:description" content="INSIDE, AI Detective и NEXUS CRM. Три личных проекта Вадима Кожевникова с видеопрезентациями.">
 <meta property="og:image" content="media/preview.png">
 <meta property="og:image:alt" content="Вадим Кожевников. Проекты INSIDE и AI Detective">
 <link rel="icon" type="image/svg+xml" href="media/vk.svg">
@@ -36,30 +36,55 @@
   <p>Инженер-конструктор. Создаю приложения <strong>с помощью ИИ.</strong></p>
 </header>
 <section class="grid" id="work" aria-label="Видеопрезентации проектов">
-<article class="tile night">
+<article class="project">
+<div class="tile night">
   <div class="copy">
     <div class="meta">Интерактивная 3D-модель</div>
     <div class="row"><h2>INSIDE</h2><button class="play" data-film="inside" aria-label="Смотреть видео об INSIDE, 24 секунды"><i></i>00:24</button></div>
     <p>Как устроен электродвигатель</p>
   </div>
   <div class="picture"><img src="media/motor.webp" alt="Электродвигатель в разрезе с медными обмотками"></div>
+</div>
+<div class="story">
+  <p>Мне хотелось показать, что происходит внутри работающего двигателя. В INSIDE можно менять скорость вращения, заглянуть под корпус и разобрать модель по узлам. А на сборочном чертеже — найти каждую деталь и сопоставить её с 3D-моделью.</p>
+  <small>Three.js · Интерактивная 3D-графика</small>
+</div>
 </article>
-<article class="tile day">
+<article class="project">
+<div class="tile day">
   <div class="copy">
     <div class="meta">Приложение для Windows</div>
     <div class="row"><h2>AI Detective</h2><button class="play" data-film="detective" aria-label="Смотреть видео об AI Detective, 20 секунд"><i></i>00:20</button></div>
     <p>Сверка договоров и предложений</p>
   </div>
   <div class="picture"><img src="media/screen.webp" alt="Сравнение сумм и сроков в двух документах"></div>
+</div>
+<div class="story">
+  <p>В предложении поставщик обещал одну цену, а в договоре появилась другая. Чтобы не искать такие расхождения вручную, я сделал AI Detective. Приложение сравнивает суммы и сроки, показывает исходные фразы и страницы. Документы остаются на компьютере.</p>
+  <small>Python · Qt Quick · Локальная сверка по правилам</small>
+</div>
 </article>
-<article class="tile soon graphite" aria-label="Проект 03 — скоро"></article>
+<article class="project">
+<div class="tile nexus">
+  <div class="copy">
+    <div class="meta">CRM для магазина электроники</div>
+    <div class="row"><h2>NEXUS CRM</h2><button class="play" data-film="nexus" aria-label="Смотреть видео о NEXUS CRM, 24 секунды"><i></i>00:24</button></div>
+    <p>От закупки устройства до продажи</p>
+  </div>
+  <div class="picture"><img loading="lazy" src="media/nexus.png" alt="Обзор NEXUS CRM с графиком прибыли и продажами по категориям"></div>
+</div>
+<div class="story">
+  <p>Сколько можно заплатить за подержанный смартфон, чтобы после ремонта и продажи остаться в плюсе? В NEXUS я связал калькулятор закупки, диагностику и склад. После продажи можно сравнить прогноз с тем, сколько магазин заработал с учётом ремонта и комиссии.</p>
+  <small>React · TypeScript · FastAPI · SQLite</small>
+</div>
+</article>
 <article class="tile soon silver" aria-label="Проект 04 — скоро"></article>
 </section>
 <section id="about">
   <h2>Обо мне</h2>
-  <div><p>В инженерной работе я привык разбираться, как устроена техника. Так появился INSIDE. В нём можно разобрать двигатель и увидеть, как его детали работают вместе.</p>
-  <p>В AI Detective я решал другую задачу. Приложение показывает, где в договоре изменились цена или срок поставки по сравнению с предложением.</p>
-  <p class="tech">Оба проекта я создал с помощью Codex. Для 3D-модели использовал Three.js, для приложения — Python и Qt Quick. Документы сверяются локально по заданным правилам.</p></div>
+  <div><p>Все три проекта я придумал для себя. Заказчиков у них не было. Мне хотелось на практике разобраться, как с помощью ИИ создавать приложения — от первой идеи до версии, которую можно открыть и попробовать.</p>
+  <p>Больше всего мне нравится момент, когда всё уже работает, а я замечаю, что можно сделать лучше. Например, в AI Detective мне хотелось сразу видеть, откуда взялась цифра в отчёте. Так рядом с результатом появились фраза из документа и номер страницы. Ради таких деталей я возвращаюсь к проекту и пробую разные решения, пока не сделаю всё, что умею на сегодняшний день.</p>
+  <p>Буду рад работать с людьми, которые так же увлечены своим делом и готовы вкладываться по полной. Хочу вместе придумывать, разрабатывать и улучшать приложения и системы, которыми удобно пользоваться каждый день.</p></div>
 </section>
 </main>
 <footer><span>© 2026 Вадим Кожевников</span><a href="#top">Наверх ↑</a></footer>
